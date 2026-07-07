@@ -1,0 +1,13 @@
+{
+  "modelo": "TF-IDF + Regresion Logistica",
+  "n_train": 27,
+  "n_test": 12,
+  "accuracy": 0.917,
+  "precision": 0.857,
+  "recall": 1.0,
+  "f1": 0.923,
+  "tiempo_entrenamiento_seg": 0.0059,
+  "tiempo_prediccion_seg_total": 0.0002,
+  "tiempo_prediccion_seg_por_ejemplo": 1.5e-05,
+  "costo_estimado_usd": 0.0
+}
