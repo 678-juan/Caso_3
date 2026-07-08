@@ -1,0 +1,40 @@
+texto,etiqueta_real,prediccion,tiempo_seg,correcto
+"Mi pedido llegó dañado y necesito que lo resuelvan HOY, tengo un evento mañana y no puedo esperar más.",urgente,urgente,21.833,True
+"Buenas tardes, quisiera saber si tienen el mismo producto en color azul disponible.",no_urgente,no_urgente,4.651,True
+Llevo 3 días sin poder acceder a mi cuenta y no puedo pagar mi factura antes del vencimiento de hoy!!,urgente,urgente,4.907,True
+"Solo quería comentarles que el empaque del producto es muy bonito, felicidades por el diseño.",no_urgente,no_urgente,4.798,True
+"Ah que bien, otra vez el producto llega roto. Ya van 3 veces, de verdad excelente servicio (nótese el sarcasmo).",urgente,no_urgente,5.499,False
+Kisiera saber komo aser el kambio de mi producto porfavor,no_urgente,no_urgente,4.446,True
+URGENTE: mi tarjeta fue cobrada dos veces y necesito el reembolso antes de que se venza mi límite de crédito mañana.,urgente,urgente,5.114,True
+"Buen día, ¿tienen promociones para el mes de diciembre?",no_urgente,no_urgente,4.784,True
+"El técnico nunca llegó a mi casa y llevo esperando desde la mañana, esto es inaceptable y necesito una solución YA.",urgente,urgente,5.188,True
+"Me encantó el servicio al cliente, muy amables todos, gracias.",no_urgente,no_urgente,4.343,True
+"jaja que curioso que la app se caiga justo cuando tengo que hacer un pago urgente, en fin, resuélvanlo pronto por favor",urgente,urgente,5.06,True
+Quisiera saber el horario de atención de la sucursal más cercana.,no_urgente,no_urgente,4.463,True
+"Se me venció la garantía hace una semana pero el producto falló antes, esto necesita atención inmediata porque perdí dinero.",urgente,urgente,4.844,True
+"Genial, mi pedido se perdió en camino... otra vez. Que maravilla de logística. Necesito que lo repongan urgente porque es un regalo de cumpleaños de mañana.",urgente,urgente,5.683,True
+"Hola, ¿cómo puedo cambiar mi dirección de envío para el próximo pedido?",no_urgente,no_urgente,4.451,True
+"No puedo entrar a la plataforma y tengo una reunión importante en 20 minutos donde necesito mostrar el reporte, ayuda por favor!!",urgente,urgente,4.787,True
+Solo escribo para dejar una sugerencia sobre el diseño de la página web.,no_urgente,no_urgente,4.344,True
+"Wow, geniial, el soporte técnico me colgó 3 veces seguidas. Sigo esperando que alguien me resuelva esto de una vez.",urgente,no_urgente,5.448,False
+"Buenas, ¿cuánto tiempo tarda normalmente el envío a provincia?",no_urgente,no_urgente,4.592,True
+Se filtró agua en mi apartamento por un daño del producto que ustedes instalaron y necesito que manden a alguien HOY mismo.,urgente,urgente,5.279,True
+"todo perfecto con mi compra, gracias por la atención",no_urgente,no_urgente,4.214,True
+"Ke lastima que el producto no sirve, ya lo devolvi dos beses y sigen mandandome el mismo con fallas, nesesito solucion ya",urgente,no_urgente,6.022,False
+Me gustaría saber si aceptan devoluciones después de 30 días.,no_urgente,no_urgente,4.56,True
+"Increíble, mi cuenta fue hackeada y ya hicieron una compra con mi tarjeta, necesito que la bloqueen inmediatamente.",urgente,urgente,5.088,True
+"Solo quería avisar que llegó todo en perfecto estado, muchas gracias.",no_urgente,no_urgente,4.479,True
+"Que lindo, cancelaron mi vuelo sin avisar y tengo que abordar en 2 horas, necesito una alternativa YA POR FAVOR.",urgente,urgente,5.038,True
+"Estoy pensando en comprar el producto, ¿me pueden dar más información sobre los materiales?",no_urgente,no_urgente,4.548,True
+"Llevo 5 llamadas hoy sin que nadie me atienda y mi negocio está parado por culpa de su sistema caído, esto es grave.",urgente,urgente,5.288,True
+Gracias por la rápida respuesta a mi consulta anterior.,no_urgente,no_urgente,4.168,True
+"Otra vez sin luz por su culpa, y tengo medicamentos que necesitan refrigeración, esto es una emergencia real.",urgente,urgente,4.685,True
+¿Podrían indicarme cómo funciona el programa de puntos?,no_urgente,no_urgente,4.176,True
+"Excelente, mi pago no se procesó pero igual me descontaron el dinero, necesito que revisen esto de inmediato antes de que se me acumulen intereses.",urgente,urgente,5.401,True
+Quería felicitar al repartidor por su amabilidad.,no_urgente,no_urgente,4.321,True
+"Que ironía, el 'soporte 24/7' no contesta hace 6 horas y mi servidor sigue caído, cada minuto pierdo clientes.",urgente,urgente,5.103,True
+"Buenas, quisiera saber si hacen envíos internacionales.",no_urgente,no_urgente,4.32,True
+"Mi hijo tiene una alergia grave y el producto que compré no tiene el ingrediente correcto en la etiqueta, necesito saber si es seguro AHORA MISMO.",urgente,urgente,5.416,True
+Solo pasaba a dejar un comentario positivo sobre la nueva actualización de la app.,no_urgente,no_urgente,4.466,True
+Se me vence el plazo para reclamar la garantía en 2 horas y nadie me ha contestado el correo que envié hace 3 días.,urgente,urgente,5.091,True
+¿Tienen descuentos para estudiantes?,no_urgente,no_urgente,3.981,True
