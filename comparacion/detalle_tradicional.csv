@@ -1,0 +1,13 @@
+texto,etiqueta_real,prediccion,correcto
+¿Podrían indicarme cómo funciona el programa de puntos?,no_urgente,no_urgente,True
+Solo escribo para dejar una sugerencia sobre el diseño de la página web.,no_urgente,no_urgente,True
+"Mi pedido llegó dañado y necesito que lo resuelvan HOY, tengo un evento mañana y no puedo esperar más.",urgente,urgente,True
+"Me encantó el servicio al cliente, muy amables todos, gracias.",no_urgente,no_urgente,True
+"Que ironía, el 'soporte 24/7' no contesta hace 6 horas y mi servidor sigue caído, cada minuto pierdo clientes.",urgente,urgente,True
+"No puedo entrar a la plataforma y tengo una reunión importante en 20 minutos donde necesito mostrar el reporte, ayuda por favor!!",urgente,urgente,True
+"Mi hijo tiene una alergia grave y el producto que compré no tiene el ingrediente correcto en la etiqueta, necesito saber si es seguro AHORA MISMO.",urgente,urgente,True
+"Hola, ¿cómo puedo cambiar mi dirección de envío para el próximo pedido?",no_urgente,no_urgente,True
+Me gustaría saber si aceptan devoluciones después de 30 días.,no_urgente,no_urgente,True
+Llevo 3 días sin poder acceder a mi cuenta y no puedo pagar mi factura antes del vencimiento de hoy!!,urgente,urgente,True
+"Ke lastima que el producto no sirve, ya lo devolvi dos beses y sigen mandandome el mismo con fallas, nesesito solucion ya",urgente,urgente,True
+"Estoy pensando en comprar el producto, ¿me pueden dar más información sobre los materiales?",no_urgente,urgente,False

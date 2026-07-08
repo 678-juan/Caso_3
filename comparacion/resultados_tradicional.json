@@ -6,8 +6,8 @@
   "precision": 0.857,
   "recall": 1.0,
   "f1": 0.923,
-  "tiempo_entrenamiento_seg": 0.0059,
-  "tiempo_prediccion_seg_total": 0.0002,
-  "tiempo_prediccion_seg_por_ejemplo": 1.5e-05,
+  "tiempo_entrenamiento_seg": 0.005,
+  "tiempo_prediccion_seg_total": 0.0003,
+  "tiempo_prediccion_seg_por_ejemplo": 2.4e-05,
   "costo_estimado_usd": 0.0
 }

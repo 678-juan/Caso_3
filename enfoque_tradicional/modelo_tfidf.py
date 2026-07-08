@@ -4,6 +4,9 @@ Enfoque Tradicional: TF-IDF + Regresión Logística
 Clasifica reclamos como 'urgente' o 'no_urgente' usando un vectorizador
 TF-IDF clásico + un modelo de Regresión Logística.
 
+Requisitos previos:
+    python -m pip install pandas scikit-learn
+
 Uso:
     python modelo_tfidf.py
 """
@@ -20,6 +23,7 @@ from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_sc
 
 DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "reclamos.csv"
 RESULTS_PATH = Path(__file__).resolve().parent.parent / "comparacion" / "resultados_tradicional.json"
+DETALLE_PATH = Path(__file__).resolve().parent.parent / "comparacion" / "detalle_tradicional.csv"
 
 
 def cargar_datos():
@@ -73,6 +77,10 @@ def entrenar_y_evaluar(df, test_size=0.3, random_state=42):
         "etiqueta_real": y_test.values,
         "prediccion": y_pred,
     })
+    # Convertimos 1/0 de vuelta a "urgente"/"no_urgente" para que sea legible,
+    # igual que el detalle_llm.csv del otro enfoque
+    detalle["etiqueta_real"] = detalle["etiqueta_real"].map({1: "urgente", 0: "no_urgente"})
+    detalle["prediccion"] = detalle["prediccion"].map({1: "urgente", 0: "no_urgente"})
     detalle["correcto"] = detalle["etiqueta_real"] == detalle["prediccion"]
 
     return metricas, detalle
@@ -100,6 +108,9 @@ def main():
     with open(RESULTS_PATH, "w", encoding="utf-8") as f:
         json.dump(metricas, f, ensure_ascii=False, indent=2)
     print(f"\nResultados guardados en: {RESULTS_PATH}")
+
+    detalle.to_csv(DETALLE_PATH, index=False)
+    print(f"Detalle caso por caso guardado en: {DETALLE_PATH}")
 
 
 if __name__ == "__main__":

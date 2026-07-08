@@ -4,7 +4,7 @@ Enfoque LLM: Clasificación via Prompt con Ollama (modelo local)
 Clasifica reclamos como 'urgente' o 'no_urgente' enviando un prompt
 a un modelo local servido por Ollama (http://localhost:11434).
 
-Requisitos previos (en tu máquina, NO en este sandbox):
+Requisitos previos (en tu máquina):
     1. Instalar Ollama: https://ollama.com/download
     2. Descargar un modelo, por ejemplo:
          ollama pull llama3.2
